@@ -1,0 +1,15 @@
+:root {
+  --bg-image: url("background.jpg");
+  --bg-fallback: #1e2327;
+}
+
+@-moz-document url-prefix("about:blank") {
+  html, body {
+    background: var(--bg-fallback) var(--bg-image) center / cover no-repeat fixed !important;
+  }
+}
+@-moz-document url-prefix("moz-extension://") {
+  body#hnewtab {
+    background: var(--bg-fallback) var(--bg-image) center / cover no-repeat fixed !important;
+  }
+}
